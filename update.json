@@ -1,0 +1,10 @@
+{
+  "version": "261224",
+  "release_date": "2026-12-24",
+  "download_url": "https://joyspace.jd.com/pages/DwIxQ5doxJlopkpsscz2",
+  "notes": [
+    "修复部分尺寸文案与视觉比例",
+    "支持水印浓度滑杆和白色投影",
+    "支持按尺寸控制 JPG 大小"
+  ]
+}
